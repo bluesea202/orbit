@@ -1,0 +1,8 @@
+nav [aria-current="page"] { color: #ff905d }
+main { display: block; max-width: 1150px }
+section { background: #050611 }
+section canvas { z-index: -2 }
+section::before { background: linear-gradient(60deg, #04040afa 4%, #04040acc 24%, transparent 63%) }
+@media(max-width:760px){
+  section::before { background: linear-gradient(transparent 36%, #04040af5 93%) }
+}
