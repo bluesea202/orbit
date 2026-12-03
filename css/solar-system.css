@@ -1,0 +1,70 @@
+nav [aria-current]{color:#ff905d}
+.planets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0;list-style:none;margin:18px 0 12px}
+.planets li,.solar-notes{
+  margin:0;
+  background:#101014;
+  border:1px solid #29292d;
+  border-radius:16px;
+  padding:0 20px;
+  list-style:none;
+}
+.planets li{display:flow-root;padding:22px 18px;font-weight:700}
+.planet-nav{gap:8px;margin:22px 0 16px;max-width:400px}
+.planet-nav button{font-weight:600;min-height:44px}
+.planet-nav button:focus-visible{outline:2px solid white;outline-offset:3px}
+.planet-group[hidden]{display:none}
+.solar-notes{grid-column:1 / -1}
+.solar-notes h2{margin:22px 0 18px}
+.planets p{font-size:14px;font-weight:400;margin-top:5px}
+.planets span{float:right;width:48px;height:48px;margin:4px 0 8px 12px;border-radius:50%;background:radial-gradient(circle at 25% 25%,#ffffff40,transparent 30%,#000a 78%),var(--planet);position:relative}
+.planets .planet-1{--planet:#ada39b}
+.planets .planet-2{--planet:#edb568}
+.planets .planet-3{--planet:linear-gradient(35deg,#307ed3 38%,#73a871 40% 58%,#368ae4 61%)}
+.planets .planet-4{--planet:#db6946}
+.planets .planet-5{--planet:repeating-linear-gradient(10deg,#ce8958 0 5px,#ead1ab 6px 10px)}
+.planets .planet-6{--planet:#e8bf86}
+.planets .planet-6 span:after{content:"";position:absolute;inset:17px -9px;border:3px solid #dfc8a2;border-radius:50%;transform:rotate(-25deg)}
+.planets .planet-7{--planet:#87e0e7}
+.planets .planet-8{--planet:#436cef}
+@media(max-width:560px){.planets{grid-template-columns:1fr}}
+
+main{display:block;max-width:1100px}
+.planets li{position:relative}
+.planets li:has(button:hover),.planets li:focus-within{border-color:#ff905d}
+.open-quiz{background:none;border:0;color:#ff9968;padding:0;margin-top:14px}
+.open-quiz::after{content:"";position:absolute;inset:0;border-radius:16px}
+dialog{
+  width:min(460px,92vw);
+  max-height:88dvh;
+  margin:auto;
+  padding:24px;
+  background:#101014;
+  color:#fafafa;
+  border:1px solid #39393e;
+  border-radius:20px;
+}
+dialog::backdrop{background:#000b;backdrop-filter:blur(5px)}
+dialog form{position:absolute;right:14px;top:12px}
+dialog form button{font-size:24px;line-height:1;padding:6px 10px}
+dialog .row{margin:14px 0 18px}
+dialog .card{margin:0;padding:0;border:0;background:none}
+dialog .card small{display:none}
+body:has(dialog[open]){overflow:hidden}
+dialog progress{display:block;width:100%;height:5px;accent-color:#ff905d;margin-bottom:18px}
+dialog .next-question{width:100%;margin-top:18px;background:#ff905d;color:#15100e;font-weight:700}
+dialog .next-question:disabled{background:#232327;color:#aaa;border-color:#333;cursor:default}
+dialog .choices button{padding:10px 5px;min-height:44px}
+dialog .card:not([hidden]){animation:slide-in .22s ease-out}
+@keyframes slide-in{from{transform:translateX(16px);opacity:0}}
+@media(prefers-reduced-motion:reduce){dialog .card:not([hidden]){animation:none}}
+@media(max-height:540px){
+  dialog{padding:14px;max-height:96dvh}
+  dialog .row,dialog h3,dialog progress,dialog .next-question{margin:6px 0}
+  dialog .card p{line-height:1.4}
+}
+dialog progress[hidden]{display:none}
+.review p{font-size:14px;line-height:1.6;margin:6px 0}
+.review .wrong,.review .answer{font-weight:700;color:#ff9968;margin-top:16px}
+.review .answer{color:#84dfc0;border-top:1px solid #343438;padding-top:14px}
+.review p:empty{display:none}
+dialog .score{letter-spacing:0}

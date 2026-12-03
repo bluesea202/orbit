@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORBIT | 태양계 3D</title>
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./css/orbit.css"><header id="home"><strong><i></i>ORBIT</strong><nav aria-label="주요 메뉴"><a href="./index.html#home">홈</a><a href="./solar-system.html">태양계</a><a aria-current="page" href="./solar-system-3d.html">태양계 3D</a><a href="./index.html#stars">별과 은하</a><a href="./index.html#notes">탐구 노트</a><a href="./index.html#quiz">우주 퀴즈</a></nav></header>
+<main id="universe">
+  <div id="stage" aria-label="태양계 3D 모형"></div>
+  <div class="intro"><small>ORBIT　 /　 SOLAR SYSTEM</small><h1>태양계 3D</h1>
+    <p id="hint">드래그로 회전 · 휠 또는 두 손가락으로 확대</p></div>
+  <div id="tools">
+    <button id="pause">Ⅱ　일시정지</button>
+    <button id="speed" aria-label="공전 속도 변경">1×</button>
+    <button id="paths" aria-pressed="true">궤도</button>
+    <button id="reset">전체 보기</button>
+  </div>
+  <div id="info" hidden aria-live="polite">
+    <button id="close" aria-label="전체 보기">×</button>
+    <small></small><h2></h2><p></p><dl></dl>
+  </div>
+  <div class="dock"><div id="targets" aria-label="천체 선택"></div>
+  <div class="note">학습용 모형 · 천체 크기와 거리, 시간은 실제 비율과 다릅니다.</div></div>
+</main>
+<script src="./js/vendor/three.min.js"></script>
+<script src="./js/earth-map.js"></script>
+<script src="./js/orbit.js"></script>
+</html>
+

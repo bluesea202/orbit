@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORBIT | 태양계</title>
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./css/solar-system.css">
+<header id="home"><strong><i></i>ORBIT</strong><nav aria-label="주요 메뉴"><a href="./index.html#home">홈</a><a aria-current="page" href="./solar-system.html">태양계</a><a href="./solar-system-3d.html">태양계 3D</a><a href="./index.html#stars">별과 은하</a><a href="./index.html#notes">탐구 노트</a><a href="./index.html#quiz">우주 퀴즈</a></nav></header>
+<main><article>
+<small>SOLAR SYSTEM　 /　 08 PLANETS</small><h1>태양계</h1>
+<nav class="planet-nav" aria-label="행성 유형">
+<button type="button" aria-controls="group-0" aria-pressed="true">지구형 행성</button>
+<button type="button" aria-controls="group-1" aria-pressed="false">목성형 행성</button>
+</nav>
+<div id="group-0" class="planet-group">
+<p>수성, 금성, 지구, 화성은 암석과 금속으로 이루어져 단단한 표면이 있어요.</p>
+<ol class="planets" start="1">
+<li class="planet-1"><span aria-hidden="true"></span><b>01</b> 수성<p>태양에 가장 가까워요.</p><button class="open-quiz" aria-haspopup="dialog" aria-controls="quiz" aria-label="수성 태양계 퀴즈 풀기">퀴즈 풀기 →</button></li>
+<li class="planet-2"><span aria-hidden="true"></span><b>02</b> 금성<p>표면 온도가 가장 높아요.</p><button class="open-quiz" aria-haspopup="dialog" aria-controls="venus-quiz" aria-label="금성 태양계 퀴즈 풀기">퀴즈 풀기 →</button></li>
+<li class="planet-3"><span aria-hidden="true"></span><b>03</b> 지구<p>액체 상태의 바다가 있어요.</p></li>
+<li class="planet-4"><span aria-hidden="true"></span><b>04</b> 화성<p>산화 철 때문에 붉게 보여요.</p></li>
+</ol>
+<div class="solar-notes">
+<h2>지구형 행성 탐구 노트</h2>
+<details><summary><b>01</b>태양에서 가까운 행성부터 볼까요?</summary><p>수성, 금성, 지구, 화성, 목성, 토성, 천왕성, 해왕성 순서예요. 지구는 세 번째, 토성은 여섯 번째 행성이에요.</p></details>
+<details><summary><b>02</b>태양에 가장 가까운 수성보다 금성이 더 뜨거운 이유는 뭘까요?</summary><p>금성의 두꺼운 이산화 탄소 대기가 열이 우주로 빠져나가는 것을 막아 강한 온실 효과를 일으켜요.</p></details>
+</div>
+</div>
+<div id="group-1" class="planet-group" hidden>
+<p>목성과 토성은 가스 거대 행성이고, 천왕성과 해왕성은 얼음 거대 행성이에요.</p>
+<ol class="planets" start="5">
+<li class="planet-5"><span aria-hidden="true"></span><b>05</b> 목성<p>태양계에서 가장 커요.</p></li>
+<li class="planet-6"><span aria-hidden="true"></span><b>06</b> 토성<p>얼음 고리가 뚜렷해요.</p></li>
+<li class="planet-7"><span aria-hidden="true"></span><b>07</b> 천왕성<p>자전축이 옆으로 누워 있어요.</p></li>
+<li class="planet-8"><span aria-hidden="true"></span><b>08</b> 해왕성<p>태양에서 가장 멀리 있어요.</p></li>
+</ol>
+<div class="solar-notes">
+<h2>목성형 행성 탐구 노트</h2>
+<details><summary><b>01</b>지구와 목성의 표면은 어떻게 다를까요?</summary><p>지구에는 발을 디딜 수 있는 암석 지각이 있어요. 목성은 주로 수소와 헬륨으로 이루어져 있어 구름 아래로 내려가도 땅처럼 뚜렷한 표면이 없어요.</p></details>
+<details><summary><b>02</b>토성에만 고리가 있을까요?</summary><p>목성, 천왕성, 해왕성에도 고리가 있어요. 토성의 고리는 넓고 얼음 조각이 빛을 잘 반사해서 특히 눈에 잘 띄어요.</p></details>
+</div>
+</div>
+</article>
+</main>
+<dialog id="quiz" aria-labelledby="quiz-title">
+  <form method="dialog"><button aria-label="퀴즈 닫기" autofocus>×</button></form>
+  <small>MERCURY　 /　 01</small>
+  <div class="row"><h2 id="quiz-title">태양계 퀴즈</h2><b class="score"></b></div>
+</dialog>
+<dialog id="venus-quiz" aria-labelledby="venus-title">
+  <form method="dialog"><button aria-label="퀴즈 닫기" autofocus>×</button></form>
+  <small>VENUS　 /　 02</small>
+  <div class="row"><h2 id="venus-title">태양계 퀴즈</h2><b class="score"></b></div>
+</dialog>
+<script src="./js/question-bank.js"></script>
+
+<script src="./js/quiz.js"></script>
+<script src="./js/quiz-dialog.js"></script>
+
+<script src="./js/planet-nav.js"></script>
+<script src="./js/mercury-sfx.js"></script></html>
+
+

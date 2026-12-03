@@ -1,0 +1,39 @@
+*{
+  box-sizing:border-box
+}
+
+body{
+  margin:0;
+  background:#040405;
+  color:#fafafa;
+  font:16px system-ui,sans-serif;
+  word-break:keep-all
+}
+
+a{
+  color:#ddd;
+  text-decoration:none;
+  font-size:14px
+}
+
+a:hover,summary:hover,small,b{
+  color:#ff905d
+}
+
+small,b{
+  font:600 12px monospace;
+  letter-spacing:1.6px
+}
+
+p{
+  color:#bdbdc5;
+  line-height:1.75;
+  margin:10px 0 0
+}
+
+h2{
+  font-size:23px;
+  margin:0;
+  letter-spacing:-1px
+}
+
